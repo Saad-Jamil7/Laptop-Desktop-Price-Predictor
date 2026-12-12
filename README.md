@@ -38,6 +38,13 @@ The project uses a computer hardware pricing dataset containing specifications s
 
 The target variable is `price`, and predictions are expressed in USD.
 
+## Statistical Analysis 
+XGBoost reached R² of 0.874 for laptops and 0.844 for desktops.
+Its average error was USD 143 for laptops and USD 135 for desktops.
+It beat linear regression by about USD 10–12 (p < 0.001), a real but small gain.
+RAM and GPU tier were the most informative features for both device types.
+CPU and GPU tiers each separated prices strongly (ε² about 0.6)
+
 ## ⚙️ Machine Learning Workflow
 
 1. **Data preparation:** Prepare hardware features and separate device types.
